@@ -1,4 +1,5 @@
 ## Contents
 
-* [Getting Started](https://github.com/tenry92/libluna/wiki/Getting-started)
+* [Getting started](https://github.com/tenry92/libluna/wiki/Getting-started)
+* [Editor configuration](https://github.com/tenry92/libluna/wiki/Editor-configuration)
 * [Assets](https://github.com/tenry92/libluna/wiki/Assets)
