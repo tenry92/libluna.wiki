@@ -12,7 +12,7 @@ Because of this, assets that are required by your project, must be specified in 
 * tilesets
 * fixed-width and variable-width fonts
 
-In order to add the files "assets/texture1.png" and "assets/teture2.png" to the assets and encode it in 32-bit RGBA, you add the following lines to your CMakeLists.txt:
+In order to add the files "assets/texture1.png" and "assets/texture2.png" to the assets and encode it in 32-bit RGBA, you add the following lines to your CMakeLists.txt:
 
 ```cmake
 include(libs/libluna/cmake/utils.cmake)
